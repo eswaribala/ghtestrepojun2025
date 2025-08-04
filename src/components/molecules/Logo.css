@@ -1,0 +1,10 @@
+.logo{
+    display: inline-flex;
+    justify-content: space-between;
+    
+    background-color: #4CAF50;
+    padding: 10px 20px;
+ 
+    width: 100% !important;
+    
+}

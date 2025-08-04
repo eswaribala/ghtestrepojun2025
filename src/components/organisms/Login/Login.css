@@ -1,0 +1,7 @@
+.login{
+    margin-right: 5%;
+    padding: 5%;
+}
+.MuiFormHelperText-root.Mui-error {
+    color: red;
+}
